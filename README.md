@@ -1,7 +1,7 @@
 ## Página pessoal - FIAP
 
 ## Sobre o projeto
-Landing page pessoal desenvolvida como parte das atividades da FIAP da matéria front-end.
+Landing page pessoal desenvolvida como parte das primeiras atividades da FIAP da matéria front-end.
 
 ## Objetivo do site
 Aplicar conceitos de HTML, CSS e versionamento com GitHub.
@@ -16,7 +16,7 @@ Aplicar conceitos de HTML, CSS e versionamento com GitHub.
 
 
 ## Logo
-![Logo] (https://ui-avatars.com/api/?background=7E22CE&color=2E1065&name=Gabriella+)
+[Logo] (https://ui-avatars.com/api/?background=7E22CE&color=2E1065&name=Gabriella+)
 
 ## Informações
 Nome: Gabriela Serni Ponzetta 
