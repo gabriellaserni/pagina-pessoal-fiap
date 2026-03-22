@@ -6,10 +6,10 @@ Landing page pessoal desenvolvida como parte das primeiras atividades da FIAP da
 ## Objetivo do site
 Aplicar conceitos de HTML, CSS e versionamento com GitHub.
 
-## Paleta de 
+## Paleta de cores
 - Primary: #7E22CE
 - Secondary: #38BDF8
-- Backgroud: #FAF5FF
+- Background: #FAF5FF
 - Text: #2E1065
 - Accent: #F97316
 - Radius: 10px
