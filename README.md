@@ -16,7 +16,7 @@ Aplicar conceitos de HTML, CSS e versionamento com GitHub.
 
 
 ## Logo
-[Logo] (https://ui-avatars.com/api/?background=7E22CE&color=2E1065&name=Gabriella+)
+[Logo] (https://ui-avatars.com/api/?background=7E22CE&color=2E1065&name=Gabriella+Serni)
 
 ## Informações
 Nome: Gabriela Serni Ponzetta 
