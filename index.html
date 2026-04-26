@@ -193,18 +193,39 @@
         <section id="contato">
             <h2>Contato</h2>
             <div class="contact-grid">
+
+                <div class="contact-card">
+                    <h3>Envie sua mensagem</h3>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Nome <span class="required">*</span></label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem <span class="required">*</span></label>
+                            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" rows="4"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                    </form>
+                </div>
+
                 <div class="contact-card">
                     <h3>E-mail</h3>
                     <a href="mailto:gabisserni@gmail.com" class="email-link">gabisserni@gmail.com</a>
-                </div>
-                <div class="contact-card">
-                    <h3>Redes Sociais</h3>
+
+                    <h3 style="margin-top: 20px;">Redes Sociais</h3>
                     <ul class="social-links">
                         <li><a href="https://github.com/gabriellaserni" target="_blank">GitHub</a></li>
                         <li><a href="https://linkedin.com/in/gabriellaserni" target="_blank">LinkedIn</a></li>
                         <li><a href="https://instagram.com/gab.serni" target="_blank">Instagram</a></li>
                     </ul>
                 </div>
+
             </div>
         </section>
 
