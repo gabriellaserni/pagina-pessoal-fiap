@@ -45,7 +45,7 @@ nav {
 .nav-logo {
     width: 34px;
     height: 34px;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
 .nav-brand span {
@@ -112,7 +112,7 @@ header.hero p {
 .btn {
     display: inline-block;
     padding: 10px 26px;
-    border-radius: 8px;
+    border-radius: 10px;
     text-decoration: none;
     font-weight: 600;
     font-size: 14px;
@@ -451,7 +451,7 @@ footer {
 .form-group textarea {
     padding: 9px 12px;
     border: 1px solid #e0d4f5;
-    border-radius: 8px;
+    border-radius: 10px;
     font-size: 14px;
     font-family: Arial, sans-serif;
     color: #1e1e2e;
@@ -478,7 +478,7 @@ footer {
     color: white;
     border: none;
     padding: 11px;
-    border-radius: 8px;
+    border-radius: 10px;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
