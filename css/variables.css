@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #7E22CE;
+    --purple-dark: #2E1065;
+    --purple-light: #FAF5FF;
+    --blue: #38BDF8;
+    --orange: #F97316;
+    --white: #ffffff;
+    --bg: #f4f4f6;
+    --text: #1e1e2e;
+    --text-muted: #6b7280;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+}
