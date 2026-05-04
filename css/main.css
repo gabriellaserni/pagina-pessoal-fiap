@@ -103,6 +103,25 @@ section h2 {
     font-size: 12px;
 }
 
+/* ── ACCORDION ── */
+.accordion {
+    border: 1px solid var(--purple);
+    border-radius: 14px;
+    padding: 16px 20px;
+}
+
+.accordion summary {
+    font-weight: 600;
+    color: var(--purple);
+    list-style: none;
+    cursor: pointer;
+    margin-bottom: 0;
+}
+
+.accordion[open] summary {
+    margin-bottom: 20px;
+}
+
 /* ── TABELAS ── */
 .table-wrap {
     background: white;
@@ -241,20 +260,42 @@ table tr:nth-child(even) {
 }
 
 .social-links li a:hover {
-    background-color: #6b21a8;
+    background-color: var(--purple-dark);
     transform: translateY(-1px);
+}
+
+/* ── BOTÃO VOLTAR AO TOPO ── */
+#backToTop {
+    opacity: 0;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: var(--purple);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.2s;
+    z-index: 999;
+}
+
+#backToTop.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#backToTop:hover {
+    background: var(--purple-dark);
+    transform: translateY(-2px);
 }
 
 /* ── RESPONSIVIDADE ── */
 @media (max-width: 640px) {
-    nav {
-        padding: 0 16px;
-    }
-
-    .nav-links {
-        display: none;
-    }
-
     header.hero h1 {
         font-size: 26px;
     }

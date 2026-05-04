@@ -34,7 +34,7 @@ nav {
 
 .nav-links {
     list-style: none;
-    display: flex;
+    display: none;
     gap: 6px;
 }
 
@@ -50,6 +50,31 @@ nav {
 
 .nav-links li a:hover {
     background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+/* ── MENU ABERTO (todas as telas) ── */
+.nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 52px;
+    left: 0;
+    width: 100%;
+    background: var(--purple);
+    padding: 20px 24px;
+    gap: 16px;
+    z-index: 99;
+    align-items: center;
+}
+
+/* ── TOGGLE BUTTON ── */
+.nav-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
     color: white;
 }
 
@@ -110,4 +135,11 @@ header.hero p {
     background-color: transparent;
     color: white;
     border: 2px solid rgba(255, 255, 255, 0.7);
+}
+
+/* ── RESPONSIVIDADE ── */
+@media (max-width: 640px) {
+    nav {
+        padding: 0 16px;
+    }
 }
