@@ -33,6 +33,7 @@
             <li><a href="#projetos">Projetos</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
+        <button class="nav-toggle" id="navToggle">☰</button>
     </nav>
 
     <!-- HERO -->
@@ -73,32 +74,35 @@
 
         <section id="habilidades">
             <h2>Habilidades</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Hard Skills</h3>
-                    <ul>
-                        <li>Python</li>
-                        <li>HTML</li>
-                        <li>SQL</li>
-                        <li>Power BI</li>
-                        <li>Excel</li>
-                        <li>Linguagem R</li>
-                        <li>Bancos de dados: MySQL, Oracle SQL</li>
-                        <li>Sistemas: SAP, Manhattan (WMS), Oracle Server, Freshdesk, Trello, Google Colab, VS Code,
-                            IntelliJ IDEA, PyCharm</li>
-                    </ul>
+            <details class="accordion">
+                <summary>▶ Ver Habilidades</summary>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Hard Skills</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>HTML</li>
+                            <li>SQL</li>
+                            <li>Power BI</li>
+                            <li>Excel</li>
+                            <li>Linguagem R</li>
+                            <li>Bancos de dados: MySQL, Oracle SQL</li>
+                            <li>Sistemas: SAP, Manhattan (WMS), Oracle Server, Freshdesk, Trello, Google Colab, VS Code,
+                                IntelliJ IDEA, PyCharm</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Soft Skills</h3>
+                        <ul>
+                            <li>Pensamento analítico</li>
+                            <li>Proatividade</li>
+                            <li>Trabalho em equipe</li>
+                            <li>Criatividade</li>
+                            <li>Foco em desenvolvimento</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="skill-card">
-                    <h3>Soft Skills</h3>
-                    <ul>
-                        <li>Pensamento analítico</li>
-                        <li>Proatividade</li>
-                        <li>Trabalho em equipe</li>
-                        <li>Criatividade</li>
-                        <li>Foco em desenvolvimento</li>
-                    </ul>
-                </div>
-            </div>
+            </details>
         </section>
 
         <section id="formacao">
@@ -239,6 +243,9 @@
         <p>© 2026 Gabriella Serni — Todos os direitos reservados</p>
         <p>Desenvolvido com dedicação e whey 💪</p>
     </footer>
+
+    <button id="backToTop" title="Voltar ao topo">↑</button>
+    <script src="js/main.js"></script>
 
 </body>
 
