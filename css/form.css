@@ -63,3 +63,29 @@
     background-color: var(--purple-dark);
     transform: translateY(-1px);
 }
+
+/* ── VALIDAÇÃO ── */
+.campo-erro {
+    border-color: var(--orange) !important;
+    background: #fff5f0 !important;
+}
+
+.erro-msg {
+    color: var(--orange);
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.sucesso-msg {
+    background: #22c55e;
+    color: white;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.sucesso-msg strong {
+    font-size: 16px;
+}
