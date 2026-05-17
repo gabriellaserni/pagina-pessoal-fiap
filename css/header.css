@@ -34,7 +34,7 @@ nav {
 
 .nav-links {
     list-style: none;
-    display: none;
+    display: flex;
     gap: 6px;
 }
 
@@ -53,24 +53,9 @@ nav {
     color: white;
 }
 
-/* ── MENU ABERTO (todas as telas) ── */
-.nav-links.open {
-    display: flex;
-    flex-direction: column;
-    position: absolute;
-    top: 52px;
-    left: 0;
-    width: 100%;
-    background: var(--purple);
-    padding: 20px 24px;
-    gap: 16px;
-    z-index: 99;
-    align-items: center;
-}
-
 /* ── TOGGLE BUTTON ── */
 .nav-toggle {
-    display: block;
+    display: none;
     background: none;
     border: none;
     font-size: 24px;
@@ -141,5 +126,27 @@ header.hero p {
 @media (max-width: 640px) {
     nav {
         padding: 0 16px;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 52px;
+        left: 0;
+        width: 100%;
+        background: var(--purple);
+        padding: 20px 24px;
+        gap: 16px;
+        z-index: 99;
+        align-items: center;
     }
 }
