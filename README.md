@@ -21,3 +21,7 @@ Aplicar conceitos de HTML, CSS e versionamento com GitHub.
 ## Informações
 Nome: Gabriela Serni Ponzetta 
 RM: 566296
+
+## Site publicado
+
+[Acesse aqui](https://gabriellaserni.github.io/pagina-pessoal-fiap/)
